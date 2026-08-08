@@ -13,6 +13,6 @@
     "sourceMap": true,
     //"baseUrl": "."
   },
-  "include": ["tests/**/*.ts", "*.ts"],
+  "include": ["tests/**/*.ts", "utils/**/*.ts", "*.ts"],
   "exclude": ["node_modules"]
 }
