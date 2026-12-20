@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "playwrightautomation",
+=======
+  "name": "playwrighttypescript",
+>>>>>>> b7a26ccc748fef83b0e8d4e01840b95dbc33123a
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -10,6 +14,7 @@
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.62.1",
+<<<<<<< HEAD
     "@types/node": "^25.9.5",
     "allure-playwright": "^3.10.2"
   },
@@ -17,5 +22,12 @@
     "@faker-js/faker": "^10.4.0",
     "csv-parse": "^6.2.1",
     "xlsx": "^0.18.5"
+=======
+    "@types/node": "^26.1.2",
+    "allure-playwright": "^3.10.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+>>>>>>> b7a26ccc748fef83b0e8d4e01840b95dbc33123a
   }
 }

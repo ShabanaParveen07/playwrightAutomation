@@ -1,5 +1,6 @@
 {
   "compilerOptions": {
+<<<<<<< HEAD
     "target": "ESNext",
     //"module": "CommonJS",
     //"moduleResolution": "Node",
@@ -15,4 +16,21 @@
     "pages/**/*.ts",
     "playwright.config.ts"
 , "type-scriptPractice/oopsPractice.ts"  ]
+=======
+    "target": "ES2022",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "lib": ["ES2022", "DOM"],
+    "types": ["node"],
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": false,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "sourceMap": true,
+    //"baseUrl": "."
+  },
+  "include": ["tests/**/*.ts", "utils/**/*.ts", "*.ts"],
+  "exclude": ["node_modules"]
+>>>>>>> b7a26ccc748fef83b0e8d4e01840b95dbc33123a
 }

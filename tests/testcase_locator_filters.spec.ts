@@ -128,6 +128,7 @@ test('Find "Subscribe" buttons usingmultiple conditions',async({page})=>{
     await expect(SubscribeButton.first()).toBeVisible();
 });
 
+<<<<<<< HEAD
 /* TC-13  Find "Unsubscribe" button*/
 test(' Find "Unsubscribe" button', async({page})=>{
     const unsubscribeButton = page.getByRole('button').filter({hasText:'Unsubscribe'});
@@ -177,3 +178,5 @@ test('Verify stock status counts',async({page})=>{
 }
 
 )
+=======
+>>>>>>> b7a26ccc748fef83b0e8d4e01840b95dbc33123a
