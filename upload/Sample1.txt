@@ -1,0 +1,7 @@
+ I have primarily worked in Manual Testing, Functional Testing, Mobile Testing, and API Testing throughout my QA career. For API testing, I have used Postman to validate REST APIs, verify response status codes, validate response data, and perform negative testing.
+
+Currently, I am building my test automation skills using TypeScript with Playwright. I have been practicing writing automation scripts, creating reusable Page Object Model (POM) classes, handling locators and browser contexts, managing multiple tabs, and automating web application workflows.
+
+I also have experience using JavaScript/TypeScript concepts to write test scripts and validate application functionality. My focus is on developing maintainable automation frameworks, reducing repetitive manual testing efforts, and improving test coverage and execution efficiency.
+
+My core strength is my extensive QA experience, which helps me identify effective test scenarios and apply automation to improve overall software quality.
